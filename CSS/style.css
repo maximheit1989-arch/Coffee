@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+}
+
+body {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 500;
+    background-color: whitesmoke;
+}
+
+.header {
+    /*Устанавливаем высоту картинок на 400px*/
+    height: 400px;
+    /*Устанавливаем картинку*/
+    background-image: url('../Images/coffee-bgnd.jpeg');
+    /*Выставляем картинку по центру*/
+    background-position: center;
+    /*Фоновая картинка не повторяется, показывается только один раз*/
+    background-repeat: no-repeat;
+    /*Растягиваем картинку, чтобы полностью закрыть весь фон*/
+    background-size: cover;
+}
+
+h1 {
+    font-size: 100px;
+    font-family: "Covered By Your Grace", cursive;
+    text-align: center;
+    color: rgb(3, 150, 100, 0.75);
+    padding: 128px 0;
+}
+
+p {
+    text-align: justify;
+}
+
+.main > ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul > li {
+    margin: 100px 0;
+    border-bottom: 3px solid #e4bb97;
+    padding-bottom: 1px;
+}
+
+/*Создаём селектор*/
+.main li > h2 {
+    /*Делаем текст жирным*/
+    font-weight: 800;
+    /*Делаем текст большим*/
+    font-size: 28px;
+    /*Ставим текст по середине*/
+    text-align: center;
+    /*Делаем задний фон фиолетовым*/
+    background-color: #aa8eb5;
+    /*Делаем все буквы заглавными*/
+    text-transform: uppercase;
+}
+
+.main li > p {
+    font-size: 20px;
+    color: #454;
+    text-align: justify;
+    /*Делаем отступ всего текста слева и справа*/
+    padding: 0 15px;
+    /*Переводим абзац на 25px вперёд*/
+    text-indent: 25px;
+    /*Делаем отступ между строками*/
+    line-height: 1.5;
+}
+
+.main li > a{
+    text-decoration: none;
+    font-weight: 700;
+    /*Делаем текст жирным*/
+    text-transform: uppercase;
+    /*Предаём тексту цвет*/
+    color: #214e34;
+    /*Делаем отступ с левой стороны*/
+    padding-left: 15px;
+    /*Делаем отступы между буквами*/
+    letter-spacing: 1px;
+}
